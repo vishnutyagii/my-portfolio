@@ -1,84 +1,103 @@
-<h1 align="center">🚀 Vishnu Tyagi</h1>
+# 👋 Hey, I'm Vishnu Tyagi
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AIML+Enthusiast;Building+Modern+Web+Experiences" />
-</p>
+🚀 Passionate Developer | 💻 Competitive Programmer | 🌐 Tech Enthusiast  
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishnutyagi-git&label=Profile+Views&color=0e75b6&style=for-the-badge" />
-  <a href="https://github.com/vishnutyagi-git">
-    <img src="https://img.shields.io/github/followers/vishnutyagi-git?style=for-the-badge" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-success?style=for-the-badge" />
-</p>
+Welcome to my personal portfolio website — a place where I showcase my skills, projects, and journey in tech.
 
-<p align="center">
-  <a href="https://vishnutyagi.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-Visit-blue?style=for-the-badge" />
-  </a>
-</p>
+🔗 Live Website: https://vishnutyagi.vercel.app/
 
 ---
 
-## 🧠 About Me
+## 🧑‍💻 About Me
 
-+ Full Stack Developer (Next.js / React)
-+ Exploring AI/ML & Cloud Technologies
-+ Passionate about clean UI & performance
-⚡ Tech Arsenal
-<p align="center"> <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,git,github,vercel" /> </p>
+I am a developer who loves building interactive and visually engaging web experiences.  
+With a strong interest in **problem-solving and competitive programming**, I constantly push myself to improve my logic and coding skills.
 
+✨ What drives me:
+- Turning ideas into real-world applications  
+- Writing clean and efficient code  
+- Learning new technologies and frameworks  
 
+---
 
-🚀 Portfolio Features
+## ⚡ Tech Stack
 
-✨ Fully Responsive
-🎬 Smooth Animations
-🌗 Dark / Light Mode
-⚡ Fast Performance
-📱 Mobile Optimized
+💻 **Frontend**
+- HTML, CSS, JavaScript
+- React.js
+- Three.js (for 3D experiences)
 
+⚙️ **Backend**
+- Node.js
+- Express.js
 
-📂 Project Structure
-my-portfolio/
-├── app/
-├── components/
-├── public/
-├── styles/
-├── package.json
-└── tailwind.config.js
+🗄️ **Database**
+- MongoDB
 
+🛠️ **Tools & Platforms**
+- Git & GitHub
+- VS Code
+- Vercel
 
-📊 GitHub Stats
+---
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=vishnutyagi-git&show_icons=true&theme=tokyonight" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnutyagi-git&theme=tokyonight" /> </p>
+## 🌟 Features of My Portfolio
 
-🐍 Contribution Snake
+✨ Modern and responsive design  
+✨ Interactive 3D elements  
+✨ Smooth animations & transitions  
+✨ Clean UI/UX  
+✨ Showcases projects and skills effectively  
 
-<p align="center"> <img src="https://raw.githubusercontent.com/vishnutyagi-git/vishnutyagi-git/output/github-contribution-grid-snake.svg" /> </p>
+---
 
-🏆 Achievements
+## 📂 Projects
 
-🏅 Active learner in AI & Cloud
-📈 Growing developer presence
-💡 Building real-world projects
+Here are some of the projects featured in my portfolio:
 
-🔮 Future Goals
+- 🚀 Interactive Web Applications  
+- 💡 Real-world problem-solving projects  
+- 🎯 Competitive programming achievements  
 
-🤖 AI-powered apps
+👉 Visit the portfolio to explore all projects in detail!
 
-☁️ Cloud-native projects
+---
 
-📱 Advanced UI systems
+## 🏆 Achievements
 
-🤝 Connect With Me
+- 💻 Active Competitive Programmer  
+- 📈 Strong problem-solving skills  
+- 🚀 Continuous learner in tech  
 
-<p align="center"> <a href="mailto:your-email@example.com"> <img src="https://img.shields.io/badge/Email-Me-red?style=for-the-badge" /> </a> <a href="https://vishnutyagi.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" /> </a> <a href="https://github.com/vishnutyagi-git"> <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge" /> </a> </p>
+---
 
-⭐ Support
+## 📸 Preview
 
-⭐ Star this repo
-🍴 Fork it
-💬 Share feedback
+![Portfolio Preview](https://via.placeholder.com/800x400?text=Portfolio+Preview)
 
-<p align="center"> 🔥 <b>Code. Build. Dominate.</b> 🔥 </p>
+---
+
+## 📬 Connect With Me
+
+- 💼 LinkedIn: [Your LinkedIn Link]
+- 🐙 GitHub: [Your GitHub Link]
+- 📧 Email: your-email@example.com  
+
+---
+
+## ⭐ Support
+
+If you like my work, consider giving this repo a ⭐  
+It really motivates me to keep building!
+
+---
+
+## 🚀 Future Improvements
+
+- Adding more advanced projects  
+- Enhancing 3D UI experience  
+- Performance optimization  
+
+---
+
+💡 *“Code. Create. Innovate.”*
