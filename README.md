@@ -1,103 +1,126 @@
-# 👋 Hey, I'm Vishnu Tyagi
+# 🚀 Vishnu Tyagi — Portfolio
 
-🚀 Passionate Developer | 💻 Competitive Programmer | 🌐 Tech Enthusiast  
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hey+I'm+Vishnu+Tyagi;Full+Stack+Developer;Competitive+Programmer;Building+Cool+Things+🚀" />
+</p>
 
-Welcome to my personal portfolio website — a place where I showcase my skills, projects, and journey in tech.
-
-🔗 Live Website: https://vishnutyagi.vercel.app/
+<p align="center">
+  <a href="https://vishnutyagi.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐 Live Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=VishnuTyagi&label=Profile+Views&color=blueviolet&style=for-the-badge" />
+</p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-I am a developer who loves building interactive and visually engaging web experiences.  
-With a strong interest in **problem-solving and competitive programming**, I constantly push myself to improve my logic and coding skills.
+```diff
++ Passionate Developer
++ Problem Solver
++ Tech Explorer
+```
 
-✨ What drives me:
-- Turning ideas into real-world applications  
-- Writing clean and efficient code  
-- Learning new technologies and frameworks  
+I’m someone who loves turning **ideas into interactive digital experiences**.
+From writing efficient code to building visually appealing interfaces — I enjoy every bit of it.
 
----
+⚡ Currently focused on:
 
-## ⚡ Tech Stack
-
-💻 **Frontend**
-- HTML, CSS, JavaScript
-- React.js
-- Three.js (for 3D experiences)
-
-⚙️ **Backend**
-- Node.js
-- Express.js
-
-🗄️ **Database**
-- MongoDB
-
-🛠️ **Tools & Platforms**
-- Git & GitHub
-- VS Code
-- Vercel
+* Building **modern web apps**
+* Improving **DSA & competitive programming**
+* Exploring **3D web experiences (Three.js)**
 
 ---
 
-## 🌟 Features of My Portfolio
+## 🧠 Tech Arsenal
 
-✨ Modern and responsive design  
-✨ Interactive 3D elements  
-✨ Smooth animations & transitions  
-✨ Clean UI/UX  
-✨ Showcases projects and skills effectively  
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
+
+</p>
 
 ---
 
-## 📂 Projects
+## ✨ Portfolio Highlights
 
-Here are some of the projects featured in my portfolio:
+🔥 What makes my portfolio different:
 
-- 🚀 Interactive Web Applications  
-- 💡 Real-world problem-solving projects  
-- 🎯 Competitive programming achievements  
+* 🎯 Smooth animations & transitions
+* 🌌 3D interactive elements
+* ⚡ Fast & responsive design
+* 🎨 Clean UI with modern feel
+* 💡 Projects that reflect real skills
 
-👉 Visit the portfolio to explore all projects in detail!
+---
+
+## 🚀 Featured Work
+
+```yaml
+Projects:
+  - Interactive Web Apps
+  - Real-world Problem Solving
+  - Competitive Programming Practice
+```
+
+👉 Explore all projects here:
+🌐 https://vishnutyagi.vercel.app/
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VishnuTyagi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishnuTyagi&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🏆 Achievements
 
-- 💻 Active Competitive Programmer  
-- 📈 Strong problem-solving skills  
-- 🚀 Continuous learner in tech  
+🏅 Competitive Programming Enthusiast
+📈 Consistent Learner
+🚀 Building & Improving Daily
 
 ---
 
-## 📸 Preview
+## 🌐 Connect With Me
 
-![Portfolio Preview](https://via.placeholder.com/800x400?text=Portfolio+Preview)
+<p align="center">
+  <a href="YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="YOUR_GITHUB">
+    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 📬 Connect With Me
+## ⚡ Fun Zone
 
-- 💼 LinkedIn: [Your LinkedIn Link]
-- 🐙 GitHub: [Your GitHub Link]
-- 📧 Email: your-email@example.com  
+```js
+while(alive){
+   code();
+   learn();
+   build();
+   repeat();
+}
+```
 
 ---
 
 ## ⭐ Support
 
-If you like my work, consider giving this repo a ⭐  
-It really motivates me to keep building!
+If you like my work, drop a ⭐
+It motivates me to build even cooler stuff 😄
 
 ---
 
-## 🚀 Future Improvements
-
-- Adding more advanced projects  
-- Enhancing 3D UI experience  
-- Performance optimization  
-
----
-
-💡 *“Code. Create. Innovate.”*
+<p align="center">
+  ⚡ "Code. Create. Dominate." ⚡
+</p>
