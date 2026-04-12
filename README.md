@@ -1,126 +1,127 @@
-# 🚀 Vishnu Tyagi — Portfolio
+# ⚡ Vishnu Tyagi — Digital Playground
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hey+I'm+Vishnu+Tyagi;Full+Stack+Developer;Competitive+Programmer;Building+Cool+Things+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2500&color=00F7FF&center=true&vCenter=true&width=700&lines=Hey+I'm+Vishnu+Tyagi;Full+Stack+Developer+🚀;Competitive+Programmer+💻;I+Build+Things+That+Stand+Out+⚡" />
 </p>
 
 <p align="center">
   <a href="https://vishnutyagi.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Live Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/🌐 Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=VishnuTyagi&label=Profile+Views&color=blueviolet&style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/vishnutyagii/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:vishnutyagi41@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=VishnuTyagi&label=Visitors&color=blueviolet&style=for-the-badge" />
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🧠 Who Am I?
 
-```diff
-+ Passionate Developer
-+ Problem Solver
-+ Tech Explorer
+```js
+const Vishnu = {
+  role: "Full Stack Developer",
+  passion: ["Coding", "Problem Solving", "Building Cool Stuff"],
+  currentFocus: ["DSA", "Web Dev", "3D Experiences"],
+  mindset: "Keep Learning 🚀"
+}
 ```
 
-I’m someone who loves turning **ideas into interactive digital experiences**.
-From writing efficient code to building visually appealing interfaces — I enjoy every bit of it.
-
-⚡ Currently focused on:
-
-* Building **modern web apps**
-* Improving **DSA & competitive programming**
-* Exploring **3D web experiences (Three.js)**
+I don’t just write code —
+I build **experiences that people remember.**
 
 ---
 
-## 🧠 Tech Arsenal
+## 🛠️ Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,threejs" />
 </p>
 
 ---
 
-## ✨ Portfolio Highlights
+## 🚀 What Makes My Portfolio Different?
 
-🔥 What makes my portfolio different:
+<div align="center">
 
-* 🎯 Smooth animations & transitions
-* 🌌 3D interactive elements
-* ⚡ Fast & responsive design
-* 🎨 Clean UI with modern feel
-* 💡 Projects that reflect real skills
+✨ Smooth UI/UX
+🌌 3D Interactive Elements
+⚡ Lightning Fast Performance
+🎯 Clean & Minimal Design
+🔥 Real Projects — Not Just Tutorials
 
----
-
-## 🚀 Featured Work
-
-```yaml
-Projects:
-  - Interactive Web Apps
-  - Real-world Problem Solving
-  - Competitive Programming Practice
-```
-
-👉 Explore all projects here:
-🌐 https://vishnutyagi.vercel.app/
+</div>
 
 ---
 
-## 📊 GitHub Stats
+## 🌐 Live Preview
+
+<p align="center">
+  <a href="https://vishnutyagi.vercel.app/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=200&section=header&text=Visit%20My%20Portfolio&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Power Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=VishnuTyagi&show_icons=true&theme=tokyonight&hide_border=true" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishnuTyagi&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 🏆 Achievements
-
-🏅 Competitive Programming Enthusiast
-📈 Consistent Learner
-🚀 Building & Improving Daily
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VishnuTyagi&theme=react-dark&hide_border=true"/>
+</p>
 
 ---
 
-## 🌐 Connect With Me
+## 🧩 Featured Work
+
+```yaml
+- Interactive Portfolio Website 🌐
+- Full Stack Web Apps ⚡
+- Competitive Programming 💻
+```
+
+---
+
+## ⚡ Philosophy
+
+> "First, solve the problem. Then, write the code."
+
+---
+
+## 🧪 Current Mode
+
+```bash
+> Building Projects...
+> Improving Logic...
+> Leveling Up Daily 🚀
+```
+
+---
+
+## 🤝 Let's Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="YOUR_GITHUB">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/vishnutyagii/">
+    <img src="https://img.shields.io/badge/Let's Connect-LinkedIn-blue?style=for-the-badge"/>
   </a>
 </p>
 
 ---
 
-## ⚡ Fun Zone
+## ⭐ If You Like My Work
 
-```js
-while(alive){
-   code();
-   learn();
-   build();
-   repeat();
-}
-```
-
----
-
-## ⭐ Support
-
-If you like my work, drop a ⭐
-It motivates me to build even cooler stuff 😄
+Give this repo a ⭐ and support my journey 🚀
 
 ---
 
 <p align="center">
-  ⚡ "Code. Create. Dominate." ⚡
+  🔥 Built with passion, caffeine, and late-night debugging.
 </p>
