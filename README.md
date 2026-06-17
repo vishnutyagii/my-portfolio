@@ -1,112 +1,18 @@
-# <p align="center">⚡ Vishnu Tyagi ⚡</p>
+# 💫 About Me:
+Building real-world full stack web applications using the MERN stack and improving my development skills through projects and open source contributions.<br>Open source projects and innovative web development projects where I can contribute and learn.<br>Getting better at advanced backend development, scalability, and real-world production-level projects.<br>AI/ML concepts along with enhancing my MERN stack and full stack development skills.<br>Web development, MERN stack, full stack projects, and open source contributions.<br>I enjoy building real-world projects and actively contributing to open source while exploring new technologies 🚀
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=250&section=header&text=Vishnu%20Tyagi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=2500&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+🚀;Competitive+Programmer+💻;Building+Next+Gen+Web+Experiences+⚡" />
-</p>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vishnutyagii) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tyagii.vishnu@gmail.com) 
 
----
-
-<p align="center">
-  <a href="https://vishnutyagi.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐 Portfolio-111?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/vishnutyagii/">
-    <img src="https://img.shields.io/badge/LinkedIn-111?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-  </a>
-  <a href="mailto:vishnutyagi41@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-111?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-  </a>
-</p>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=vishnutyagii&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=vishnutyagii&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vishnutyagii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=vishnutyagii&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🧠 Who Am I?
-
-```js
-const Vishnu = {
-  role: "Full Stack Developer 🚀",
-  focus: ["DSA", "Web Dev", "3D Web"],
-  mindset: "Always Leveling Up ⚡",
-}
-```
-
-💡 I don’t just code — I build **experiences that stand out.**
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,threejs,git,github,vscode" />
-</p>
-
----
-
-## 🚀 Portfolio Highlights
-
-✨ Smooth Animations
-🌌 3D Interactive UI
-⚡ Fast Performance
-🎯 Clean & Minimal Design
-🔥 Real Projects (Not Tutorials)
-
----
-
-## 🌐 Live Portfolio
-
-<p align="center">
-  <a href="https://vishnutyagi.vercel.app/">
-    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,100:8A2BE2&height=120&section=header&text=Visit%20My%20Portfolio&fontSize=30&fontColor=ffffff"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishnuTyagi&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishnuTyagi&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🐍 Contribution Snake (🔥 killer effect)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VishnuTyagi/VishnuTyagi/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## ⚡ Dev Mode
-
-```bash
-> Eat 🍜
-> Code 💻
-> Sleep 😴
-> Repeat 🔁
-```
-
----
-
-## 🏆 Mindset
-
-> "Consistency beats talent when talent doesn't work hard."
-
----
-
-## ⭐ Support
-
-If you like my work — drop a ⭐
-It actually means a lot 🙌
-
----
-
-<p align="center">
-  🔥 Built with passion, hustle & late-night debugging ⚡
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
